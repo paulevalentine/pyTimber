@@ -1,10 +1,7 @@
 # module to calculate the capacity of timber sections
 # Revisions to module
 # 15 March 24 udl bending / shear deflection added.
-
-
-import math
-import analysis # beam analysis module
+# import analysis # beam analysis module
 
 
 # General class that forms a timber element
